@@ -30,7 +30,7 @@ body::before {
 
 /* ================= HEADER ================= */
 .header {
-    background: #020e09;
+    background: #063d26;
     padding: 1rem 0;
     position: sticky;
     top: 0;
@@ -442,6 +442,62 @@ body::before {
     display: block;
     border-radius: 8px;
     margin: 0 auto;
+    cursor: zoom-in;
+}
+
+/* Image modal on projects page */
+.image-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.88);
+    z-index: 1200;
+}
+
+.image-modal.open {
+    display: flex;
+}
+
+.image-modal-dialog {
+    position: relative;
+    max-width: min(95vw, 1300px);
+    max-height: 90vh;
+    width: auto;
+}
+
+.image-modal img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 90vh;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.image-modal-close {
+    position: absolute;
+    top: -14px;
+    right: -14px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #111111;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.image-modal-caption {
+    margin-top: 10px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.95rem;
 }
 
 .project-meta {
@@ -728,6 +784,40 @@ body::before {
     font-size: 1.18rem;
 }
 
+/* ================= SCROLL REVEAL ================= */
+.reveal {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+}
+
+.reveal.reveal-left {
+    transform: translate3d(-36px, 0, 0);
+}
+
+.reveal.reveal-right {
+    transform: translate3d(36px, 0, 0);
+}
+
+.reveal.reveal-scale {
+    transform: scale(0.94);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
 
 /* keep responsive rules below */
 /* ================= RESPONSIVE ================= */
@@ -764,6 +854,15 @@ body::before {
 
     .projects-grid {
         grid-template-columns: 1fr;
+    }
+
+    .image-modal {
+        padding: 12px;
+    }
+
+    .image-modal-close {
+        top: -10px;
+        right: -6px;
     }
 
 }
