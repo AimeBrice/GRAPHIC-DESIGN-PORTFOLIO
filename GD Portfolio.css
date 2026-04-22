@@ -19,6 +19,29 @@ body {
     position: relative;
 }
 
+img {
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+.header-container,
+.hero-container,
+.second-image-container,
+.footer-container,
+.projects-hero-inner,
+.projects-section,
+.about-hero,
+.about-description,
+.reviews-section,
+.contact-hero,
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: clamp(16px, 3vw, 32px);
+    padding-right: clamp(16px, 3vw, 32px);
+}
+
 /* Dark overlay (instead of opacity on body) */
 body::before {
     content: "";
@@ -39,9 +62,8 @@ body::before {
 }
 
 .header-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 2rem;
+    padding-top: 0;
+    padding-bottom: 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -54,8 +76,8 @@ body::before {
 }
 
 .logo-placeholder {
-    width: 160px;
-    height: 120px;
+    width: clamp(120px, 12vw, 160px);
+    height: clamp(90px, 9vw, 120px);
     background: none;
     border: none;
     border-radius: 0;
@@ -105,11 +127,11 @@ body::before {
 
 /* ================= HERO SECTION ================= */
 .hero {
-    padding: 80px 5%;
+    padding: clamp(48px, 8vw, 80px) 0;
     display: flex;
     align-items: center;
     justify-content: space-between; /* Pushes text left & image right */
-    min-height: calc(100vh - 120px);
+    min-height: calc(100vh - 110px);
 }
 
 .hero-container {
@@ -125,33 +147,30 @@ body::before {
 }
 
 .welcome-text {
-    font-size: 1rem;
+    font-size: clamp(0.9rem, 1.6vw, 1rem);
     color: rgba(255, 255, 255, 0.8);
-    margin-bottom: -0.7rem;
-    padding-left: 90px;
+    margin-bottom: -0.6rem;
 }
 
 .brand-title {
-    font-size: 6rem;
+    font-size: clamp(2.8rem, 6vw, 6rem);
     font-weight: 600;
     color: #fff;
     margin-bottom: 1rem;
     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
     line-height: 1.1;
-    padding-left: 73px;
     font-family: 'Poppins', sans-serif;
 }
 
 .brand-title .highlight {
-    font-size: 12.3rem; /* Slightly reduced from 11rem for balance */
+    font-size: clamp(3.6rem, 12vw, 12.3rem); /* fluid scale for large word */
 }
 
 .hero-subtitle {
-    font-size: 0.9rem;
+    font-size: clamp(0.9rem, 1.6vw, 1rem);
     color: rgba(255, 255, 255, 0.9);
     max-width: 500px;
     line-height: 1.6;
-    padding-left: 73px;
     padding-top: 5px;
 }
 
@@ -161,12 +180,12 @@ body::before {
     display: flex;
     justify-content: flex-end; /* Push image fully right */
     align-items: center;
-    padding-right: 40px;
+    padding-right: clamp(0px, 3vw, 40px);
 }
 
 .image-placeholder {
     width: 100%;
-    max-width: 500px;
+    max-width: min(500px, 90vw);
     aspect-ratio: 1;
     background-color: rgba(255, 255, 255, 0.1);
     border: none;
@@ -188,11 +207,11 @@ body::before {
 
 /* ================= SECOND IMAGE SECTION ================= */
 .second-image-section {
-    padding: 20px 5%;
+    padding: clamp(24px, 4vw, 32px) 0;
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    min-height: 600px;
+    min-height: auto;
     padding-top: 1px;
 }
 
@@ -208,12 +227,12 @@ body::before {
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    padding-left: 40px;
+    padding-left: clamp(0px, 3vw, 40px);
 }
 
 .image-placeholder-left {
     width: 100%;
-    max-width: 500px;
+    max-width: min(500px, 90vw);
     aspect-ratio: 1;
     background-color: rgba(255, 255, 255, 0.1);
     border: none;
@@ -237,9 +256,9 @@ body::before {
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 6rem;
-    padding-left: 3rem;
-    padding-right: 40px;
+    gap: clamp(2.5rem, 6vw, 6rem);
+    padding-left: clamp(0px, 3vw, 3rem);
+    padding-right: clamp(0px, 3vw, 40px);
 }
 
 .small-item {
@@ -250,9 +269,9 @@ body::before {
 }
 
 .small-image-placeholder {
-    width: 80px;
-    height: 80px;
-    min-width: 80px;
+    width: clamp(56px, 8vw, 80px);
+    height: clamp(56px, 8vw, 80px);
+    min-width: clamp(56px, 8vw, 80px);
     background-color: rgba(255, 255, 255, 0.1);
     border: none;
     border-radius: 12px;
@@ -292,14 +311,14 @@ body::before {
 .footer {
     background: #020e09;
     color: rgba(255, 255, 255, 0.8);
-    padding: 3rem 5%;
+    padding: clamp(2rem, 5vw, 3rem) 0;
     margin-top: 5rem;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
+    padding-left: clamp(16px, 3vw, 32px);
+    padding-right: clamp(16px, 3vw, 32px);
 }
 
 .footer-content {
@@ -376,12 +395,12 @@ body::before {
 
 /* ================= PROJECTS PAGE ================= */
 .projects-hero {
-    padding: 40px 5%;
+    padding: clamp(28px, 5vw, 40px) 0;
     text-align: center;
     color: #fff;
 }
 .projects-hero h2 {
-    font-size: 2.2rem;
+    font-size: clamp(1.8rem, 3vw, 2.2rem);
     margin-bottom: 0.5rem;
 }
 .projects-hero p {
@@ -389,19 +408,18 @@ body::before {
 }
 
 .projects-section {
-    padding: 20px 5%;
+    padding: clamp(20px, 4vw, 28px) 0;
     color: #fff;
 }
 .projects-section h3 {
     margin-bottom: 1rem;
-    font-size: 1.25rem;
-    padding-left: 90px;
+    font-size: clamp(1.05rem, 2.2vw, 1.25rem);
 }
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 8px; /* smaller gap between adjacent items */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: clamp(8px, 2.5vw, 16px); /* smaller gap between adjacent items */
     border-top: 1px solid rgba(255,255,255,0.06);
     align-items: start; /* ensure items align to top when heights differ */
     border-left: 1px solid rgba(255,255,255,0.06);
@@ -420,7 +438,7 @@ body::before {
 
 .project-image {
     width: 100%;
-    max-width: 420px; /* container max width */
+    max-width: min(420px, 90vw); /* container max width */
     height: auto; /* allow height to adapt to image ratio */
     max-height: 420px; /* cap the visual height to maintain balance */
     background-color: rgba(255,255,255,0.06);
@@ -502,7 +520,7 @@ body::before {
 
 .project-meta {
     width: 100%;
-    max-width: 420px;
+    max-width: min(420px, 90vw);
     text-align: left;
 }
 .project-meta h4 {
@@ -521,7 +539,7 @@ body::before {
 
 /* ================= ABOUT + REVIEWS ================= */
 .about-hero {
-    padding: 40px 5%;
+    padding: clamp(28px, 5vw, 40px) 0;
     color: #fff;
 }
 .about-container {
@@ -531,7 +549,7 @@ body::before {
     justify-content: center;
 }
 .about-left {
-    flex: 0 0 480px;
+    flex: 0 1 480px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -540,7 +558,8 @@ body::before {
 .about-image {
     width: 100%;
     max-width: 480px;
-    height: 480px;
+    height: auto;
+    aspect-ratio: 1;
     background-color: rgba(255,255,255,0.06);
     border: none;
     border-radius: 8px;
@@ -574,7 +593,7 @@ body::before {
 .about-right h2 {
     color: #fff;
     margin-bottom: 0.5rem;
-    font-size: 3rem;
+    font-size: clamp(2rem, 4.2vw, 3rem);
 }
 .about-right h2 {
     color: #fff;
@@ -587,11 +606,11 @@ body::before {
     color: rgba(255,255,255,0.85);
     max-width: 450px;
     margin: 0 auto;
-    padding-left: 50px;
+    padding-left: 0;
     text-align: left;
 }
 .about-description {
-    padding: 16px 5%;
+    padding: clamp(12px, 3vw, 16px) 0;
     color: rgba(255,255,255,0.85);
 }
 .projects-stats-section {
@@ -610,18 +629,18 @@ body::before {
 }
 
 .reviews-section {
-    padding: 20px 5%;
+    padding: clamp(20px, 4vw, 28px) 0;
     color: #fff;
 }
 .reviews-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: clamp(12px, 3vw, 20px);
 }
 .review-item {
     background: rgba(255,255,255,0.06);
     border: 2px dashed rgba(255,255,255,0.12);
-    height: 160px;
+    height: clamp(140px, 20vw, 180px);
     border-radius: 6px;
     display: flex;
     align-items: center;
@@ -638,7 +657,7 @@ body::before {
 
 /* ================= CONTACT PAGE ================= */
 .contact-hero {
-    padding: 40px 5%;
+    padding: clamp(28px, 5vw, 40px) 0;
     color: #fff;
 }
 .contact-container {
@@ -652,7 +671,7 @@ body::before {
 }
 
 .contact-form-wrap h2 {
-    font-size: 3rem;
+    font-size: clamp(2rem, 4.2vw, 3rem);
     margin-bottom: 0.25rem;
 }
 .contact-lead {
@@ -705,7 +724,7 @@ body::before {
 }
 .contact-info h3 {
     margin-bottom: 0.25rem;
-    font-size: 2.5rem;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
 }
 .contact-info p,
 .contact-info a {
@@ -729,7 +748,7 @@ body::before {
 }
 .contact-info h4 {
     margin-bottom: 0.25rem;
-    font-size: 2.5rem;
+    font-size: clamp(1.6rem, 3.5vw, 2.5rem);
 }
 
 .social-links li {
@@ -739,7 +758,7 @@ body::before {
     display: flex;
     align-items: center;
     gap: 0.8rem;
-    font-size: 1.05rem;
+    font-size: clamp(0.95rem, 2.3vw, 1.05rem);
 }
 .icon-slot {
     display: inline-flex;
@@ -759,7 +778,7 @@ body::before {
 .handle-info {
     color: rgba(255,255,255,0.95);
     font-weight: 600;
-    font-size: 1.15rem; /* larger handle info */
+    font-size: clamp(1rem, 2.6vw, 1.15rem); /* larger handle info */
 }
 
 /* Contact lines (email/phone/whatsapp) */
@@ -773,7 +792,7 @@ body::before {
     align-items: center;
 }
 .contact-lines .social-item {
-    font-size: 1.15rem;
+    font-size: clamp(1rem, 2.6vw, 1.15rem);
 }
 .contact-lines .icon-slot {
     width: 40px;
@@ -781,7 +800,7 @@ body::before {
     font-size: 1.05rem;
 }
 .contact-lines .handle-info {
-    font-size: 1.18rem;
+    font-size: clamp(1rem, 2.8vw, 1.18rem);
 }
 
 /* ================= SCROLL REVEAL ================= */
@@ -821,6 +840,26 @@ body::before {
 
 /* keep responsive rules below */
 /* ================= RESPONSIVE ================= */
+
+
+@media (max-width: 1024px) {
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-container {
+        gap: 2.5rem;
+    }
+
+    .hero-image {
+        padding-right: 0;
+    }
+
+    .second-image-container {
+        gap: 2.5rem;
+    }
+}
+
 @media (max-width: 768px) {
 
     .header-container {
@@ -840,19 +879,53 @@ body::before {
         gap: 2rem;
     }
 
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-subtitle {
+        max-width: 520px;
+    }
+
     .hero-image {
         justify-content: center;
     }
 
-    .brand-title {
-        font-size: 3rem;
+    .second-image-container {
+        flex-direction: column;
+        gap: 2rem;
     }
 
-    .brand-title .highlight {
-        font-size: 4rem;
+    .left-image,
+    .right-content {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .right-content {
+        gap: 2rem;
+    }
+
+    .small-item {
+        align-items: center;
     }
 
     .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-summary {
+        text-align: center;
+    }
+
+    .reviews-grid {
         grid-template-columns: 1fr;
     }
 
@@ -865,4 +938,28 @@ body::before {
         right: -6px;
     }
 
+}
+
+
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 0.6rem;
+        font-size: 0.95rem;
+    }
+
+    .project-item {
+        padding: 12px 8px;
+    }
+
+    .image-modal-close {
+        top: -6px;
+        right: -2px;
+        width: 32px;
+        height: 32px;
+        font-size: 1.2rem;
+    }
+
+    .contact-container {
+        gap: 2rem;
+    }
 }

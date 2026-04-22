@@ -4,22 +4,30 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Completed Projects - NBA GRAPHIX</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="GD Portfolio.css">
 </head>
 <body>
     <header class="header">
         <div class="header-container">
-            <div class="logo-container">
-                <div class="logo-placeholder"><img src="BRAND LOGO.png" alt="Brand Logo"></div>
-            </div>
-            <nav class="navbar">
-                <ul class="nav-menu">
-                    <li><a href="GD Portfolio.html" class="nav-link">Home</a></li>
-                    <li><a href="#business-flyers" class="nav-link">Business Flyers</a></li>
-                    <li><a href="#social-media" class="nav-link">Social Media</a></li>
-                    <li><a href="#logo-designs" class="nav-link">Logos</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                </ul>
+            <nav class="navbar navbar-expand-lg w-100 px-0">
+                <div class="container-fluid px-0 align-items-center">
+                    <a class="navbar-brand logo-container me-0" href="index.html" aria-label="NBA GRAPHIX home">
+                        <span class="logo-placeholder"><img src="BRAND LOGO.png" alt="Brand Logo"></span>
+                    </a>
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-lg-end" id="mainNavigation">
+                        <ul class="navbar-nav nav-menu ms-auto align-items-lg-center">
+                            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                            <li class="nav-item"><a href="#business-flyers" class="nav-link">Business Flyers</a></li>
+                            <li class="nav-item"><a href="#social-media" class="nav-link">Social Media</a></li>
+                            <li class="nav-item"><a href="#logo-designs" class="nav-link">Logos</a></li>
+                            <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
             </nav>
         </div>
     </header>
@@ -34,171 +42,332 @@
 
         <section class="projects-section" id="business-flyers">
             <h3>Business Flyer Designs</h3>
-            <div class="projects-grid">
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20250811_101230.jpg" alt="Business Flyer 1"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 1</h4>
-                        <p>Business flyer design for TRIO BOOKS</p>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20250811_101230.jpg" alt="Business Flyer 1"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 1</h4>
+                            <p>Business flyer design for TRIO BOOKS</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20250813_073305.jpg" alt="Business Flyer 2"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 2</h4>
-                        <p>Back to School camplaign flyer for SMILE ORGANIZATION</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20250813_073305.jpg" alt="Business Flyer 2"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 2</h4>
+                            <p>Back to School camplaign flyer for SMILE ORGANIZATION</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20250925_201822.jpg" alt="Business Flyer 3"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 3</h4>
-                        <p>Business flyer design for GLOW brand .</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20250925_201822.jpg" alt="Business Flyer 3"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 3</h4>
+                            <p>Business flyer design for GLOW brand .</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20251004_161130.jpg" alt="Business Flyer 4"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 4</h4>
-                        <p>Adverts flyer design for GLOW brand</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20251004_161130.jpg" alt="Business Flyer 4"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 4</h4>
+                            <p>Adverts flyer design for GLOW brand</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20251005_074444.jpg" alt="Business Flyer 5"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 5</h4>
-                        <p>Business flyer design for a fashion brand.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20251005_074444.jpg" alt="Business Flyer 5"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 5</h4>
+                            <p>Business flyer design for a fashion brand.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20251024_105340.jpg" alt="Business Flyer 6"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 6</h4>
-                        <p>Adverts flyer design for NBA Graphix Services.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20251024_105340.jpg" alt="Business Flyer 6"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 6</h4>
+                            <p>Adverts flyer design for NBA Graphix Services.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20251208_143822.jpg" alt="Business Flyer 7"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 7</h4>
-                        <p>Business flyer design for a Hair Brand </p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20251208_143822.jpg" alt="Business Flyer 7"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 7</h4>
+                            <p>Business flyer design for a Hair Brand </p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20260105_095326.jpg" alt="Business Flyer 8"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 8</h4>
-                        <p>Business flyer design for an Event handling brand.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20260105_095326.jpg" alt="Business Flyer 8"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 8</h4>
+                            <p>Business flyer design for an Event handling brand.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20260218_110323.jpg" alt="Business Flyer 9"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 9</h4>
-                        <p>Business flyer design for a Beauty brand, Kimbi's Glamour.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20260218_110323.jpg" alt="Business Flyer 9"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 9</h4>
+                            <p>Business flyer design for a Beauty brand, Kimbi's Glamour.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="BUSINESS FLYER/20260227_074300.jpg" alt="Business Flyer 10"></div>
-                    <div class="project-meta">
-                        <h4>Business Flyer 10</h4>
-                        <p>Business flyer for a Project writting Brand</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER/20260227_074300.jpg" alt="Business Flyer 10"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 10</h4>
+                            <p>Business flyer for a Project writting Brand</p>
+                        </div>
                     </div>
                 </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER\20260326_111110.jpg" alt="Business Flyer 11"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 11</h4>
+                            <p>Business flyer for kimbi's Glamour</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER\20260325_181049.jpg" alt="Business Flyer 12"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 12</h4>
+                            <p>Business flyer for kim's Beauty Empire</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER\20260327_104102.jpg" alt="Business Flyer 13"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 13</h4>
+                            <p>Business flyer for Mimie's Treats</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="BUSINESS FLYER\20260327_104128.jpg" alt="Business Flyer 14"></div>
+                        <div class="project-meta">
+                            <h4>Business Flyer 14</h4>
+                            <p>Business flyer for Mimie's Treats</p>
+                        </div>
+                    </div>
+                </div>
+                
             </div>
         </section>
 
         <section class="projects-section" id="social-media">
             <h3>Social Media Designs</h3>
-            <div class="projects-grid">
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260119_063819.jpg" alt="Social Post 1"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 1</h4>
-                        <p>Social Media design for a new week.</p>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260119_063819.jpg" alt="Social Post 1"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 1</h4>
+                            <p>Social Media design for a new week.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260120_072051.jpg" alt="Social Post 2"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 2</h4>
-                        <p>Social media design on the subject of Focus.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260120_072051.jpg" alt="Social Post 2"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 2</h4>
+                            <p>Social media design on the subject of Focus.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260127_185844.jpg" alt="Social Post 3"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 3</h4>
-                        <p>A call for volunteers design for CYPAN Cameroon.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260127_185844.jpg" alt="Social Post 3"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 3</h4>
+                            <p>A call for volunteers design for CYPAN Cameroon.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260127_185902.jpg" alt="Social Post 4"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 4</h4>
-                        <p>A call for membership design for CYPAN Cameroon.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260127_185902.jpg" alt="Social Post 4"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 4</h4>
+                            <p>A call for membership design for CYPAN Cameroon.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260127_190011.jpg" alt="Social Post 5"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 5</h4>
-                        <p>Social media design for the year 2026.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260127_190011.jpg" alt="Social Post 5"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 5</h4>
+                            <p>Social media design for the year 2026.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260225_074419.jpg" alt="Social Post 6"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 6</h4>
-                        <p>Social media design Educating on Branding.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260225_074419.jpg" alt="Social Post 6"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 6</h4>
+                            <p>Social media design Educating on Branding.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260127_185902.jpg" alt="Social Post 7"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 7</h4>
-                        <p>Social media design for the year 2026.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260127_185902.jpg" alt="Social Post 7"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 7</h4>
+                            <p>Social media design for the year 2026.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="SOCIAL MEDIA/20260225_074419.jpg" alt="Social Post 8"></div>
-                    <div class="project-meta">
-                        <h4>Social Post 8</h4>
-                        <p>Social media design Educating on Branding.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA/20260225_074419.jpg" alt="Social Post 8"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 8</h4>
+                            <p>Social media design Educating on Branding.</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
-
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260306_075823.jpg" alt="Social Post 9"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 9</h4>
+                            <p>Social media design for NUIST Nkambe</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260306_210133.jpg" alt="Social Post 10"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 10</h4>
+                            <p>Social media design for NUIST Nkambe</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260307_151718.jpg" alt="Social Post 11"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 11</h4>
+                            <p>Social media design for CYPAN CAMEROON</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260319_184811.jpg" alt="Social Post 12"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 12</h4>
+                            <p>Social media design for AFECAM - ACF BAMBILI</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260306_075823.jpg" alt="Social Post 13"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 13</h4>
+                            <p>Social media design for NUIST Nkambe</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260414_105012.jpg" alt="Social Post 14"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 14</h4>
+                            <p>Social media School backdrop design for NVIFP cameroon</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260414_120337.jpg" alt="Social Post 15"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 15</h4>
+                            <p>Social media Rollup design for NVIFP Cameroon</p>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="SOCIAL MEDIA\20260419_025645.jpg" alt="Social Post 16"></div>
+                        <div class="project-meta">
+                            <h4>Social Post 16</h4>
+                            <p>Social media design for CYPAN CAMEROON</p>
+                        </div>
+                    </div>
+                </div>
+          
         <section class="projects-section" id="logo-designs">
             <h3>Logo Designs & Excerpts</h3>
-            <div class="projects-grid">
-                <div class="project-item">
-                    <div class="project-image"><img src="LOGO/20251003_085113.jpg" alt="Logo 1"></div>
-                    <div class="project-meta">
-                        <h4>Logo 1</h4>
-                        <p>Logo desing for NUIST Institution.</p>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="LOGO/20251003_085113.jpg" alt="Logo 1"></div>
+                        <div class="project-meta">
+                            <h4>Logo 1</h4>
+                            <p>Logo desing for NUIST Institution.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="LOGO/20260225_181558.jpg" alt="Logo 2"></div>
-                    <div class="project-meta">
-                        <h4>Logo 2</h4>
-                        <p>Logo Design for a fashion brand, M28 DESIGNS.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="LOGO/20260225_181558.jpg" alt="Logo 2"></div>
+                        <div class="project-meta">
+                            <h4>Logo 2</h4>
+                            <p>Logo Design for a fashion brand, M28 DESIGNS.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="LOGO/20260225_184535.jpg" alt="Logo 3"></div>
-                    <div class="project-meta">
-                        <h4>Logo 3</h4>
-                        <p>Logo presentation for M28 Designs.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="LOGO/20260225_184535.jpg" alt="Logo 3"></div>
+                        <div class="project-meta">
+                            <h4>Logo 3</h4>
+                            <p>Logo presentation for M28 Designs.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-image"><img src="LOGO/20260225_202430.jpg" alt="Logo 4"></div>
-                    <div class="project-meta">
-                        <h4>Logo 4</h4>
-                        <p>Logo Design for NBA GRAPHIX.</p>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="LOGO/20260225_202430.jpg" alt="Logo 4"></div>
+                        <div class="project-meta">
+                            <h4>Logo 4</h4>
+                            <p>Logo Design for NBA GRAPHIX.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="project-item h-100">
+                        <div class="project-image"><img src="LOGO\20260329_011245.jpg" alt="Logo 5"></div>
+                        <div class="project-meta">
+                            <h4>Logo 5</h4>
+                            <p>Logo Design for MAMBO DESIGNS</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -208,24 +377,24 @@
 
     <footer class="footer">
         <div class="footer-container">
-            <div class="footer-content">
-                <div class="footer-section logo-section">
+            <div class="footer-content row g-4 align-items-start">
+                <div class="footer-section logo-section col-12 col-md-6 col-xl-3">
                     <div class="footer-logo-placeholder"><img src="BRAND LOGO.png" alt="Brand Logo"></div>
                 </div>
-                <div class="footer-section">
+                <div class="footer-section col-12 col-md-6 col-xl-3">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="GD Portfolio.html">Home</a></li>
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="projects.html">Projects</a></li>
-                        <li><a href="#">Contact</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
+                <div class="footer-section col-12 col-md-6 col-xl-3">
                     <h4>Contact</h4>
                     <p>Email: ngehbrice7@gmail.com</p>
                     <p>Phone: (+237) 672 068 448</p>
                 </div>
-                <div class="footer-section follow-section">
+                <div class="footer-section follow-section col-12 col-md-6 col-xl-3">
                     <h4>Follow Us</h4>
                     <ul>
                         <li><a href="#">Facebook</a></li>
@@ -322,5 +491,6 @@
             });
         })();
     </script>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
